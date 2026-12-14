@@ -25,3 +25,14 @@ Araç: ChatGPT. Bu rapor, yapay zekâ desteğiyle gerçekleştirilen kaynak kod 
 - Öğrencinin yaptığı değişiklikler: [Doldurulacak]
 - Gerçek cihaz test sonucu: [Doldurulacak]
 - İncelenecek kavramlar: Map, tarih işlemleri, Expo Router, hook'lar, Firestore verisinden türetilen durum.
+## Gerçek Cihaz Testi ve Hata Çözümü
+
+Uygulama Android cihazda Expo Go SDK 58 ile test edildi.
+Firebase kullanıcı kaydı, giriş, aktivite kaydı,
+Firestore veri aktarımı ve rozet sistemi doğrulandı.
+
+Bildirim kanalının oluşturulması sırasında
+NullPointerException hatasıyla karşılaşıldı.
+Özel bildirim kanalı oluşturulamadığında varsayılan
+bildirim kanalının kullanılmasını sağlayan hata
+kontrolü eklendi ve bildirim testi başarılı oldu.

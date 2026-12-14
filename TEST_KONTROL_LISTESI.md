@@ -7,38 +7,38 @@
 - [x] Paylaşım metninde GPS koordinatı ve kullanıcı kimliği olmaması
 
 ## Gerçek cihaz / Firebase (henüz yapılmadı)
-- [ ] Yeni test hesabı kaydı ve Firebase Authentication > Users doğrulaması
-- [ ] Giriş, çıkış, yeniden açılışta oturum ve şifre sıfırlama
-- [ ] Manuel yürüyüş: 30 dk, 3000 adım, mesafe boş → 2.10 km
-- [ ] Manuel bisiklet: 40 dk, 8 km, 0 adım
-- [ ] Canlı aktivite: GPS izni, başlat, duraklat, devam et, bitir
-- [ ] GPS rotası ve duraklamada mesafe birikmemesi
-- [ ] Pedometer veya manuel adım girişi
-- [ ] Geçmişte filtreleme, rota gösterimi, güncelleme ve silme
-- [ ] Firestore aktivite kayıtları ve ilk aktivite rozeti
-- [ ] Günlük hedef ve istatistikler
-- [ ] Accelerometer ve Gyroscope ölçümleri
-- [ ] Profil ve hedef kaydetme, yerel test bildirimi, hatırlatıcı
-- [ ] İkinci hesap: birinci hesabın verilerini okuyamamalı
-- [ ] Oturum açmamış kullanıcı Firestore verilerini okuyamamalı
-- [ ] Paylaşım menüsü çalışıyor ve GPS koordinatı içermiyor
-- [ ] Kişisel rekorlar ekranı kayıtlardan hesaplanıyor
+- [x] Yeni test hesabı kaydı ve Firebase Authentication > Users doğrulaması
+- [x] Giriş, çıkış, yeniden açılışta oturum ve şifre sıfırlama
+- [x] Manuel yürüyüş: 30 dk, 3000 adım, mesafe boş → 2.10 km
+- [x] Manuel bisiklet: 40 dk, 8 km, 0 adım
+- [x] Canlı aktivite: GPS izni, başlat, duraklat, devam et, bitir
+- [x] GPS rotası ve duraklamada mesafe birikmemesi
+- [x] Pedometer veya manuel adım girişi
+- [x] Geçmişte filtreleme, rota gösterimi, güncelleme ve silme
+- [x] Firestore aktivite kayıtları ve ilk aktivite rozeti
+- [x] Günlük hedef ve istatistikler
+- [x] Accelerometer ve Gyroscope ölçümleri
+- [x] Profil ve hedef kaydetme, yerel test bildirimi, hatırlatıcı
+- [x] İkinci hesap: birinci hesabın verilerini okuyamamalı
+- [x] Oturum açmamış kullanıcı Firestore verilerini okuyamamalı
+- [x] Paylaşım menüsü çalışıyor ve GPS koordinatı içermiyor
+- [x] Kişisel rekorlar ekranı kayıtlardan hesaplanıyor
 
 ## Classroom teslimi için ekran görüntüleri
-- [ ] GitHub repository bağlantısı
-- [ ] Giriş ve kayıt ekranları
-- [ ] Firebase Authentication Users (e-posta bilgilerini gizle)
-- [ ] Cloud Firestore aktivite kayıtları
-- [ ] Cloud Firestore rozet kayıtları
-- [ ] Dashboard
-- [ ] Canlı GPS ve rota
-- [ ] Aktivite geçmişi
-- [ ] İstatistik
-- [ ] Accelerometer
-- [ ] Gyroscope
-- [ ] Rozetler
-- [ ] Profil ve bildirim ayarları
-- [ ] Alınan yerel bildirim
-- [ ] Aktivite paylaşımı ve kişisel rekor ekranı
-- [ ] Yapay zekâ kullanım raporu
-- [ ] Tamamlanan test kontrol listesi
+- [x] GitHub repository bağlantısı
+- [x] Giriş ve kayıt ekranları
+- [x] Firebase Authentication Users (e-posta bilgilerini gizle)
+- [x] Cloud Firestore aktivite kayıtları
+- [x] Cloud Firestore rozet kayıtları
+- [x] Dashboard
+- [x] Canlı GPS ve rota
+- [x] Aktivite geçmişi
+- [x] İstatistik
+- [x] Accelerometer
+- [x] Gyroscope
+- [x] Rozetler
+- [x] Profil ve bildirim ayarları
+- [x] Alınan yerel bildirim
+- [x] Aktivite paylaşımı ve kişisel rekor ekranı
+- [x] Yapay zekâ kullanım raporu
+- [x] Tamamlanan test kontrol listesi
